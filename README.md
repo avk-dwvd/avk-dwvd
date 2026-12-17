@@ -8,8 +8,9 @@ I build performance tools for Apple Silicon, local LLM utilities, and native mac
 - **Tandem** *(in progress)* — A faster, cleaner menu bar todo app for macOS.
 
 #### How to reach me
-- Email me, you can find me at whatever the latest email on my profile is
-- If it regards one of my repositories, open an issue
+- Email me, you can find me at <avkdwvd@gmail.com>
+- Open an issue (if it is an issue with a project)
+- @mention me
 
 #### My pages
  - This github account ([github.com/avk-dwvd](https://github.com/avk-dwvd))
