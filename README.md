@@ -15,6 +15,6 @@ I build performance tools for Apple Silicon, local LLM utilities, and native mac
 #### My pages
  - This github account ([github.com/avk-dwvd](https://github.com/avk-dwvd))
  - Huggingface (rather empty), at [huggingface.co/avk-dwvd](https://huggingface.co/avk-dwvd)
- - PyPI, at [pypi.org/users/avk-dwvd](https://pypi.org/users/avk-dwvd)
+ - PyPI, at [pypi.org/user/avk-dwvd](https://pypi.org/user/avk-dwvd)
  - My homepage, at [avk-dwvd.github.io](https://avk-dwvd.github.io)
  - My docs pages (if applicable for the project), at avk-dwvd.github.io/<project-name>
