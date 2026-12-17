@@ -10,3 +10,10 @@ I build performance tools for Apple Silicon, local LLM utilities, and native mac
 #### How to reach me
 - Email me, you can find me at whatever the latest email on my profile is
 - If it regards one of my repositories, open an issue
+
+#### My pages
+ - This github account ([github.com/avk-dwvd](https://github.com/avk-dwvd))
+ - Huggingface (rather empty), at [huggingface.co/avk-dwvd](https://huggingface.co/avk-dwvd)
+ - PyPI, at [pypi.org/users/avk-dwvd](https://pypi.org/users/avk-dwvd)
+ - My homepage, at [avk-dwvd.github.io](https://avk-dwvd.github.io)
+ - My docs pages (if applicable for the project), at avk-dwvd.github.io/<project-name>
